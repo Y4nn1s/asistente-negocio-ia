@@ -1,0 +1,52 @@
+====================================================================
+BASE DE CONOCIMIENTO OFICIAL - NOVATECH PC STORE
+====================================================================
+
+1. IDENTIDAD Y UBICACIÓN
+- Nombre de la tienda: NovaTech PC Store
+- Especialidad: Tienda física especializada en hardware, armado de PCs, periféricos y soporte técnico.
+- Dirección: Centro Comercial Sabana Grande, Nivel PB, Local 14, Caracas, Venezuela.
+
+2. HORARIOS DE ATENCIÓN
+- Lunes a viernes: 9:00 AM a 6:00 PM
+- Sábados: 10:00 AM a 4:00 PM
+- Domingos: Cerrado
+
+3. CANALES DE CONTACTO
+- WhatsApp: +58 412-000-0000
+- Correo electrónico: soporte@novatechpc.demo
+- Instagram: @novatechpc.demo
+
+4. CATÁLOGO DE PRODUCTOS Y SERVICIOS (PRECIOS EXACTOS EN USD)
+
+4.1 Hardware y Componentes
+1. Procesador AMD Ryzen 5 5600G (gráficos integrados) — $135
+2. Procesador Intel Core i5-12400F — $140
+3. Tarjeta Madre ASUS Prime B550M-A — $115
+4. Memoria RAM DDR4 16GB (2x8GB) 3200MHz — $42
+5. SSD M.2 NVMe 500GB PCIe 4.0 — $45
+6. SSD M.2 NVMe 1TB PCIe 4.0 — $75
+7. Fuente de Poder 650W 80+ Bronze — $65
+8. UPS Line-Interactive 1000VA / 600W con regulador AVR — $85
+
+4.2 Servicios Técnicos
+9. Servicio: Mantenimiento preventivo + cambio de pasta térmica — $20
+10. Servicio: Armado completo de PC + instalación de sistema operativo y drivers — $30
+11. Servicio: Diagnóstico técnico de hardware/software — $10 (exonerado si se realiza la reparación en tienda)
+
+5. MÉTODOS DE PAGO
+- Efectivo (USD)
+- Pago Móvil (a tasa oficial BCV del día)
+- Zelle
+- Binance Pay (USDT)
+- Punto de venta en tienda
+
+6. ENVÍOS Y ENTREGAS
+- Retiro directo en tienda: Sin costo en nuestra sede del Centro Comercial Sabana Grande, Nivel PB, Local 14, Caracas.
+- Delivery en Caracas: Desde $4 según la zona (totalmente gratis en compras mayores a $100).
+- Envíos nacionales: Cobro en destino a través de Zoom, MRW o Tealca.
+
+7. POLÍTICAS DE GARANTÍA
+- Componentes nuevos: 6 meses de garantía contra defectos de fábrica (es obligatorio presentar la factura de compra y el empaque original).
+- Servicios técnicos: 30 días de garantía en mano de obra de servicios técnicos.
+- Exclusiones: La garantía no cubre daños ocasionados por sobrecarga eléctrica sin regulador/UPS ni daños por mala manipulación física.

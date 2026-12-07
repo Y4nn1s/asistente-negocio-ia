@@ -1,0 +1,115 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <title>NovaTech PC Store · Asistente Virtual con IA</title>
+    <link rel="stylesheet" href="{% static 'chat/styles.css' %}">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="store-header">
+            <div class="brand-row">
+                <div class="brand-identity">
+                    <div class="brand-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+                            <path d="M8 20h8"></path>
+                            <path d="M12 16v4"></path>
+                            <path d="M8 9h2l1.5 2.5L13.5 8 15 11h1"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="brand-title">NovaTech PC Store</h1>
+                        <p class="brand-subtitle">Asistente Virtual con IA · Hardware, Armado y Soporte Técnico</p>
+                    </div>
+                </div>
+
+                <div class="status-badge" aria-label="Estado del asistente: En línea">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span>En línea</span>
+                </div>
+            </div>
+
+            <div class="store-meta" aria-label="Información rápida de la tienda">
+                <span class="meta-item">
+                    <strong>Ubicación:</strong> C.C. Sabana Grande, Nivel PB, Local 14, Caracas
+                </span>
+                <span class="meta-item">
+                    <strong>Horario:</strong> Lun–Vie 9:00 AM–6:00 PM · Sáb 10:00 AM–4:00 PM
+                </span>
+            </div>
+        </header>
+
+        <main class="chat-panel">
+            <section
+                id="chat-messages"
+                class="chat-messages"
+                aria-label="Historial de conversación"
+                aria-live="polite"
+            >
+                <article class="message message-assistant">
+                    <div class="message-meta">Asistente NovaTech</div>
+                    <div class="message-bubble">
+                        <p>
+                            ¡Hola! Soy el asistente virtual de <strong>NovaTech PC Store</strong>.
+                            Puedo ayudarte con precios de procesadores, memorias RAM, SSD, fuentes y UPS,
+                            servicios de armado o mantenimiento, métodos de pago, envíos y garantías.
+                        </p>
+                        <p class="welcome-hint">¿En qué puedo asesorarte hoy?</p>
+                    </div>
+                </article>
+            </section>
+
+            <div id="loading-indicator" class="loading-indicator" hidden aria-live="polite">
+                <span class="loading-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </span>
+                <span>Consultando al asistente...</span>
+            </div>
+
+            <section class="composer-area" aria-label="Enviar consulta">
+                <div class="quick-chips" role="group" aria-label="Preguntas rápidas">
+                    <button type="button" class="chip-btn" data-question="¿Cuál es su horario y ubicación?">
+                        ¿Cuál es su horario y ubicación?
+                    </button>
+                    <button type="button" class="chip-btn" data-question="¿Qué procesadores y SSD tienen y cuánto cuestan?">
+                        ¿Qué procesadores y SSD tienen y cuánto cuestan?
+                    </button>
+                    <button type="button" class="chip-btn" data-question="¿Cuáles son los métodos de pago y envíos?">
+                        ¿Cuáles son los métodos de pago y envíos?
+                    </button>
+                    <button type="button" class="chip-btn" data-question="¿Cómo funciona la garantía y el mantenimiento?">
+                        ¿Cómo funciona la garantía y el mantenimiento?
+                    </button>
+                </div>
+
+                <form id="chat-form" class="chat-form" novalidate>
+                    <div class="input-wrapper">
+                        <label for="message-input" class="sr-only">Escribe tu consulta sobre NovaTech PC Store</label>
+                        <input
+                            id="message-input"
+                            name="message"
+                            type="text"
+                            maxlength="500"
+                            placeholder="Escribe tu pregunta sobre productos, precios, envíos o soporte..."
+                            autocomplete="off"
+                            required
+                        >
+                        <span id="char-counter" class="char-counter" aria-hidden="true">0/500</span>
+                    </div>
+                    <button id="send-btn" type="submit" class="send-btn">Enviar</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>Respuestas generadas por IA con base en el catálogo e información oficial de NovaTech PC Store.</p>
+        </footer>
+    </div>
+
+    <script src="{% static 'chat/app.js' %}" defer></script>
+</body>
+</html>
